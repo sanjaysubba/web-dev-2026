@@ -1,0 +1,9 @@
+.homepage {
+  color: red;
+}
+
+.header {
+  background-color: var(--color-thanos);
+  padding: 20px;
+  text-align: center;
+}

@@ -4,10 +4,109 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>First web dev</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        :root {
+            --color-beige: #FBEBDA;
+            --color-pinku: #F8BED7;
+            --color-thanos: #C092AD;
+        }
+
+        body {
+            font-family: monospace;
+            background-color: var(--color-beige);
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: fantasy;
+            color: purple;
+        }
+
+        h5 {
+            color: lavender;
+        }
+
+        #id1,
+        #id2,
+        #id4 {
+            color: rgb(61, 240, 61);
+        }
+
+        #id3,
+        #id5 {
+            color: rgb(250, 123, 55);
+        }
+
+        .text-bold {
+            font-weight: bold;
+        }
+
+        .italic {
+            font-style: italic;
+        }
+
+        .card {
+            border: 1px solid red;
+            border-radius: 4px;
+            width: 200px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .card-name,
+        .card-profession {
+            font-weight: bold;
+        }
+
+        .card-actor .card-name {
+            color: rgb(96, 245, 96);
+        }
+    </style>
 </head>
 <body>
-this is first web dev class
+    <nav>
+        <a href="./about-me.html" title="About me">About me</a>
+    </nav>
 
-<h1>Learning web is amazing</h1>
+    <h1 style="color:#95a211; font-family:'Courier New', Courier, monospace; font-size: 40px;;">First Heading</h1>
+    <h2>Second Heading</h2>
+    <h3>Third Heading</h3>
+    <h4>Fourth Heading</h4>
+    <h5>Fifth Heading</h5>
+    <h6>Sixth Heading</h6>
+    <p>Miruna <br> Magar</p>
+
+    <a href="https://www.google.com/">Google</a>
+
+    <img src="./images/spiderman.jpg" alt="">
+
+
+    <p id="id1">Yudhistir</p>
+    <p id="id2" class="text-bold italic">Bhim</p>
+    <p id="id3">Arjun</p>
+    <p id="id4" class="text-bold">Nakul</p>
+    <p id="id5">Sahadev</p>
+
+
+    <div class="card card-actor">
+        <div class="content">
+            <p class="card-name">Nischal Basnet</p>
+            <p class="card-profession">Kaley dai</p>
+        </div>
+    </div>
+
+    <div class="card card-actress">
+        <div class="content">
+            <p class="card-name">Swastima Khadka</p>
+            <p class="card-profession">Nepali Heroine</p>
+        </div>
+    </div>
 </body>
 </html>
